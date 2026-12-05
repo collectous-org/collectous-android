@@ -49,6 +49,6 @@ Publishing to Maven Central (signed, released automatically):
 Credentials live in `~/.gradle/gradle.properties`, never in this repository:
 `mavenCentralUsername` / `mavenCentralPassword` (Central Portal user token) and
 `signingInMemoryKey` / `signingInMemoryKeyId` / `signingInMemoryKeyPassword` (GPG key
-`304624596EA57F6E6D7FD44665C43D967A0EDAA9`, published on keyserver.ubuntu.com and keys.openpgp.org).
+`C6064367FCD2A61A54648FB39FE9DAE4E359AA53`, published on keyserver.ubuntu.com and keys.openpgp.org).
 Bump the version in `collectous/build.gradle.kts` (`coordinates` and `SDK_VERSION`) — Central never
 accepts the same version twice.
